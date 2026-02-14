@@ -1,0 +1,8 @@
+function changeColor() {
+    // Change background color
+    document.body.style.backgroundColor = "lightgreen";
+
+    // Change text message
+    document.getElementById("message").innerHTML =
+        "Background color changed successfully!";
+}
